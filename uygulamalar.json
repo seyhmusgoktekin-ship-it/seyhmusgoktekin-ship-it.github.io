@@ -1,6 +1,6 @@
 {
   "surum": 1,
-  "guncelleme": "2026-11-29T13:26:07Z",
+  "guncelleme": "2026-12-06T13:31:55Z",
   "uygulamalar": [
     {
       "id": "com.goktekin.belgelerim",
@@ -76,8 +76,10 @@
       "id": "com.goktekin.suret",
       "ad": "SURET",
       "aciklama": "Fotoğraf düzenle; GIF, video ve PDF yap, belge tara, özel fotoğraflarını gizle",
-      "ikon": "https://play-lh.googleusercontent.com/aaAVNOS853PFrQggb_CDaUctXVnveLlTtvTiaYZeE_s7e5CRFuziHpUv8wOqWr9g1xAseJJw2vTJKyxjbVw1=s256",
+      "ikon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1e/f5/d0/1ef5d0b2-5120-e37b-4e52-c497ea753c33/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "ios": "https://apps.apple.com/app/id6818719971",
       "android": "https://play.google.com/store/apps/details?id=com.goktekin.suret",
+      "iosBundle": "com.goktekin.suret",
       "androidPaket": "com.goktekin.suret",
       "en": {
         "ad": "SURET",
