@@ -1,6 +1,6 @@
 {
   "surum": 1,
-  "guncelleme": "2026-12-06T13:31:55Z",
+  "guncelleme": "2026-12-08T15:31:16Z",
   "uygulamalar": [
     {
       "id": "com.goktekin.belgelerim",
@@ -46,15 +46,15 @@
     },
     {
       "id": "com.goktekin.notdefteri",
-      "ad": "Notebook: Quick Notes",
+      "ad": "Notova: Notebook & Quick Notes",
       "aciklama": "Notlar, yapılacaklar, alışveriş listesi, günlük, rutinler. Reklamsız, hesapsız.",
-      "ikon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/10/7f/41/107f41ff-f2d8-e049-6b00-0b06560a3768/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "ikon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/4a/3f/3f4a3f3a-f256-05b3-acc5-286f7fd6c9a5/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
       "ios": "https://apps.apple.com/app/id6827060008",
       "android": "https://play.google.com/store/apps/details?id=com.goktekin.notdefteri",
       "iosBundle": "com.goktekin.notdefteri",
       "androidPaket": "com.goktekin.notdefteri",
       "en": {
-        "ad": "Notebook: Quick Notes",
+        "ad": "Notova: Notebook & Quick Notes",
         "aciklama": "Notes, to-dos, shopping lists, journal and habits. No ads, no account."
       }
     },
